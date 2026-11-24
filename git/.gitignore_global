@@ -5,3 +5,4 @@ Thumbs.db
 .nvimlog
 
 **/.claude/settings.local.json
+.tmp/
