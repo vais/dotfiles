@@ -8,5 +8,5 @@ mouse-hide-while-typing = true
 font-feature = -calt,-liga,-dlig
 keybind = ctrl+m=text:\r
 window-inherit-working-directory = true
-unfocused-split-opacity = 1
+unfocused-split-opacity = 0.5
 macos-titlebar-style = tabs
