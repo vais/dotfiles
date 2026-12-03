@@ -441,7 +441,6 @@ imap <silent> <F5> <Esc><F5>
 
 " Map jj to Esc
 imap jj <Esc>
-tmap jj <C-w>N
 
 " Trigger normal mode on scroll in terminal
 function! s:term_scroll(dir) abort

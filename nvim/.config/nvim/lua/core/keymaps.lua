@@ -89,9 +89,6 @@ vim.keymap.set('i', '<F5>', '<Esc><Cmd>write<CR>', { silent = true })
 -- Map jj to escape insert mode.
 vim.keymap.set('i', 'jj', '<Esc>', { silent = true })
 
--- Map jj to leave terminal-job mode and enter terminal-normal mode.
-vim.keymap.set('t', 'jj', '<C-\\><C-n>', { silent = true })
-
 -- Redraw, reload file if changed on disk, resync syntax, and refresh ALE diagnostics.
 vim.keymap.set('n', '<Leader>l', '<C-l><Cmd>checktime<CR><Cmd>syntax sync fromstart<CR><Cmd>ALELint<CR>', { silent = true })
 
