@@ -5,6 +5,7 @@
 	s = status
 	l = log --pretty=format:'%C(auto)%h %ad | %s%d [%an]' --graph --date=iso
 	b = branch
+	w = worktree
 	c = checkout
 	pushup = !git push --set-upstream origin $(git symbolic-ref --short HEAD)
   gone = "!f() { git for-each-ref refs/heads --format '%(if:equals=[gone])%(upstream:track)%(then)%(refname:short)%(end)' | xargs -r git branch -D; }; f"
