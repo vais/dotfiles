@@ -14,7 +14,6 @@
 	default = simple
 [core]
 	excludesfile = ~/.gitignore_global
-	editor = vim -u NONE
 [grep]
 	fallbackToNoIndex = true
 [filter "lfs"]
